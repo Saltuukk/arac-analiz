@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.jpg
+*.jpeg
+*.png
+.env
+.streamlit/secrets.tomlarac_analizi.ipynb 
