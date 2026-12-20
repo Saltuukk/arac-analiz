@@ -6,3 +6,4 @@ __pycache__/
 *.png
 .env
 .streamlit/secrets.tomlarac_analizi.ipynb 
+.ipynb_checkpoints/ 
